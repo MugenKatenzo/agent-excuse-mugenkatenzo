@@ -13,4 +13,4 @@ if (LINE.length > 200) {
 }
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
-console.log(LINE);
+console.log(`${LINE} (${LINE.length} characters)`);
